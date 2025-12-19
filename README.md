@@ -1,8 +1,11 @@
 # FPGA-Accelerated Dense Optical Flow using Pyramidal Horn-Schunck
 
 **Authors:** Dumitrescu Alex-Cezar ; Serban Mihnea-Alexandru ; Morarasu Alexandru
+
 **Institution:** UPB ACS
+
 **Target Platform:** Xilinx Artix-7 FPGA
+
 **Implementation Language:** PyMTL3 (Python to Verilog Translation)
 
 ## 1. Project Overview
